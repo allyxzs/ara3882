@@ -1,0 +1,10 @@
+name: ara3882
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Document Practice Trainer — hands-on accessible documents trainer with progressive exercises and immediate feedback (ARA 3882, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3882:
+    main: src/main.cr
