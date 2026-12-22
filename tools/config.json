@@ -1,0 +1,33 @@
+{
+ "n": 3882,
+ "name": "Document Practice Trainer",
+ "function": "hands-on accessible documents trainer with progressive exercises and immediate feedback",
+ "palette": "#7dd3fc",
+ "layout": "split",
+ "port": 38820,
+ "defaults": [
+  5.0,
+  31.0,
+  8.0,
+  70.0
+ ],
+ "result": [
+  155.0,
+  40.0,
+  28.0,
+  20.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Exercises per session",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Practice minutes per week",
+  "Exercises per week",
+  "Successful exercises per week",
+  "Sessions in 4 weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 36 H96 M24 60 H96 M24 84 H96\" stroke=\"#7dd3fc\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"36\" r=\"10\" fill=\"#7dd3fc\"/><circle cx=\"76\" cy=\"60\" r=\"10\" fill=\"#7dd3fc\"/><circle cx=\"56\" cy=\"84\" r=\"10\" fill=\"#7dd3fc\"/></svg>"
+}
